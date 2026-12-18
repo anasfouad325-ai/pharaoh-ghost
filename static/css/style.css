@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: #f5f5f5;
+    font-family: sans-serif;
+    line-height: 1.8;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 22px 7%;
+    border-bottom: 1px solid #80651e;
+    background: #090909;
+}
+
+.logo {
+    color: #d4af37;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 15px;
+    background: radial-gradient(circle, #171307 0%, #050505 70%);
+}
+
+.symbol {
+    color: #d4af37;
+    font-size: 100px;
+    text-shadow: 0 0 25px #d4af37;
+}
+
+h1 {
+    font-size: clamp(32px, 7vw, 65px);
+    letter-spacing: 3px;
+}
+
+h1 span {
+    color: #d4af37;
+}
+
+.hero p {
+    color: #aaa;
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #d4af37;
+    color: #050505;
+}
+
+.section {
+    padding: 75px 8%;
+    text-align: center;
+    scroll-margin-top: 20px;
+}
+
+.section h2 {
+    color: #d4af37;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #101010;
+    border: 1px solid #4b3b16;
+    border-radius: 12px;
+    padding: 30px 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #d4af37;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 25px #d4af3718;
+}
+
+.card h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.card p {
+    color: #bbb;
+}
+
+.featured {
+    border-color: #d4af37;
+    box-shadow: 0 0 15px #d4af3720;
+}
+
+.price {
+    color: #d4af37 !important;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.note {
+    color: #888;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #090909;
+    border-top: 1px solid #80651e;
+    color: #888;
+}
+
+@media (max-width: 650px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+}
+.request-form {
+    max-width: 550px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.request-form input,
+.request-form select,
+.request-form textarea {
+    width: 100%;
+    padding: 15px;
+    background: #101010;
+    color: white;
+    border: 1px solid #80651e;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.request-form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.request-form button {
+    padding: 15px;
+    background: #d4af37;
+    color: #050505;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.flash-message {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    text-align: center;
+    color: #d4af37;
+    background: #171307;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+}
+
+/* PHARAOH GHOST - Contact Section */
+
+#contact {
+    background: #080808;
+    color: #f5f5f5;
+}
+
+#contact h2 {
+    color: #d4af37;
+}
+
+#contact .contact-info {
+    margin-top: 55px;
+}
+
+#contact .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+#contact .card {
+    background: linear-gradient(145deg, #171717, #080808);
+    border: 1px solid #b8962e;
+    border-radius: 14px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+#contact .card:hover {
+    border-color: #ffd700;
+    transform: translateY(-5px);
+    box-shadow: 0 0 18px rgba(212, 175, 55, 0.2);
+}
+
+#contact .card h3 {
+    color: #d4af37;
+}
+
+#contact .card p {
+    color: #cccccc;
+}
+
+#contact .card a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 22px;
+    background: #d4af37;
+    color: #080808;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+#contact .card a:hover {
+    background: #ffd700;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.35);
+}
+
+#contact .request-form input,
+#contact .request-form select,
+#contact .request-form textarea {
+    background: #151515;
+    color: #ffffff;
+    border: 1px solid #8f7428;
+}
+
+#contact .request-form input::placeholder,
+#contact .request-form textarea::placeholder {
+    color: #aaaaaa;
+}
+

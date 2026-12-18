@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | PHARAOH GHOST</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">𓂀 PHARAOH GHOST</div>
+    <h3>لوحة الإدارة</h3>
+</header>
+
+<section class="section">
+
+    <h2>طلبات العملاء</h2>
+
+    {% with messages = get_flashed_messages() %}
+        {% for message in messages %}
+            <p class="flash-message">{{ message }}</p>
+        {% endfor %}
+    {% endwith %}
+
+    {% if requests %}
+        <div class="cards">
+
+            {% for item in requests %}
+
+                <article class="card">
+
+                    <h3>طلب رقم #{{ item.id }}</h3>
+
+                    <p>الاسم: {{ item.customer_name }}</p>
+                    <p>التواصل: {{ item.contact }}</p>
+                    <p>الخدمة: {{ item.service_type }}</p>
+                    <p>التفاصيل: {{ item.description }}</p>
+
+                    <p>
+                        الحالة:
+                        {% if item.status == "completed" %}
+                            <span style="color:#4caf50;">مكتمل ✓</span>
+                        {% else %}
+                            <span style="color:#d4af37;">قيد التنفيذ</span>
+                        {% endif %}
+                    </p>
+
+                    <p>التاريخ: {{ item.created_at }}</p>
+
+                    {% if item.status != "completed" %}
+                        <form method="POST"
+                              action="{{ url_for('complete_request', request_id=item.id) }}">
+
+                            <input type="hidden"
+                                   name="csrf_token"
+                                   value="{{ csrf_token() }}">
+
+                            <button type="submit">
+                                تم إنجاز الطلب ✓
+                            </button>
+
+                        </form>
+                    {% endif %}
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+    {% else %}
+        <p>لا توجد طلبات حتى الآن.</p>
+    {% endif %}
+
+    <form method="POST" action="{{ url_for('admin_logout') }}">
+        <input type="hidden"
+               name="csrf_token"
+               value="{{ csrf_token() }}">
+
+        <button type="submit" class="admin-logout">
+            تسجيل الخروج
+        </button>
+    </form>
+
+</section>
+
+</body>
+</html>
+

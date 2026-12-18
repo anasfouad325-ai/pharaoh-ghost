@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050505">
+    <meta name="description" content="PHARAOH GHOST - حلول تقنية وخدمات رقمية وأمن سيبراني مصرح به.">
+    <title>PHARAOH GHOST | التقنية بعقلية مختلفة</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        :root {
+            --gold: #d4af37;
+            --black: #050505;
+            --panel: #111;
+        }
+
+        body {
+            background: var(--black);
+            color: #eee;
+        }
+
+        a { color: inherit; }
+
+        .hero {
+            min-height: 78vh;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            margin: 15px 0;
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+        }
+
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .gold-btn {
+            display: inline-block;
+            padding: 13px 25px;
+            border-radius: 7px;
+            background: var(--gold);
+            color: #080808;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .outline-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            border: 1px solid var(--gold);
+            border-radius: 7px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        .section {
+            background: #080808;
+        }
+
+        .section:nth-of-type(even) {
+            background: #0c0c0c;
+        }
+
+        .card {
+            background: linear-gradient(145deg, #171717, #090909);
+            border: 1px solid #80651e;
+            color: white;
+        }
+
+        .card h3 {
+            color: var(--gold);
+        }
+
+        .card p {
+            color: #bbb;
+        }
+
+        .contact-card a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 11px 20px;
+            background: var(--gold);
+            color: #050505;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .price {
+            color: var(--gold) !important;
+            font-size: 30px;
+        }
+
+        .section-description {
+            color: #aaa;
+            margin-bottom: 25px;
+        }
+
+        .request-form button {
+            background: var(--gold);
+            color: #050505;
+        }
+
+        footer {
+            background: #050505;
+            border-top: 1px solid #80651e;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">𓂀 PHARAOH GHOST</div>
+
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#services">الخدمات</a>
+        <a href="#market">السوق</a>
+        <a href="#plans">الاشتراكات</a>
+        <a href="#contact">تواصل معنا</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <div class="symbol">𓂀</div>
+
+    <h1>PHARAOH <span>GHOST</span></h1>
+
+    <p>
+        عالم التقنية والحلول الرقمية والأمن السيبراني
+    </p>
+
+    <p>
+        نطور الأفكار ونقدم حلولًا تقنية بطريقة احترافية.
+    </p>
+
+    <div class="hero-actions">
+        <a href="#services" class="gold-btn">اكتشف خدماتنا</a>
+        <a href="#contact" class="outline-btn">اطلب خدمتك</a>
+    </div>
+
+</section>
+
+<section id="services" class="section">
+
+    <h2>خدماتنا</h2>
+
+    <p class="section-description">
+        حلول تقنية مصممة لتلبية احتياجاتك.
+    </p>
+
+    <div class="cards">
+
+        <article class="card">
+            <h3>الأمن السيبراني</h3>
+            <p>
+                مراجعة أمنية للمواقع والتطبيقات والأنظمة
+                ضمن نطاق مصرح به.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>تطوير المواقع</h3>
+            <p>
+                تصميم وبرمجة مواقع الويب والصفحات
+                الإلكترونية.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>الحماية التقنية</h3>
+            <p>
+                مراجعة الإعدادات الأمنية وتحسين حماية
+                الأنظمة والحسابات.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="market" class="section">
+
+    <h2>سوق الخدمات</h2>
+
+    <p class="section-description">
+        اكتشف خدماتنا الرقمية واطلب الخدمة المناسبة لك.
+    </p>
+
+    <div class="cards">
+
+        <article class="card">
+            <h3>خدمات الويب</h3>
+            <p>تصميم وتطوير المواقع الإلكترونية.</p>
+            <a href="#contact" class="outline-btn">اطلب الخدمة</a>
+        </article>
+
+        <article class="card">
+            <h3>المراجعة الأمنية</h3>
+            <p>فحص أمني مصرح به وتوصيات للحماية.</p>
+            <a href="#contact" class="outline-btn">اطلب الخدمة</a>
+        </article>
+
+        <article class="card">
+            <h3>الاستشارات التقنية</h3>
+            <p>مساعدة تقنية لفهم المشكلات واختيار الحلول.</p>
+            <a href="#contact" class="outline-btn">اطلب الخدمة</a>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="plans" class="section">
+
+    <h2>الاشتراكات</h2>
+
+    <p class="section-description">
+        اختر الباقة المناسبة لاحتياجاتك.
+    </p>
+
+    <div class="cards">
+
+        <article class="card">
+            <h3>Silver</h3>
+            <p class="price">10$</p>
+            <p>الخدمات الأساسية.</p>
+            <a href="#contact" class="gold-btn">اشترك الآن</a>
+        </article>
+
+        <article class="card featured">
+            <h3>Gold</h3>
+            <p class="price">15$</p>
+            <p>مميزات وخدمات إضافية.</p>
+            <a href="#contact" class="gold-btn">اشترك الآن</a>
+        </article>
+
+    </div>
+
+    <p class="note">
+        الأسعار مبدئية، وتفاصيل مدة الاشتراك ومحتويات كل باقة
+        يتم تأكيدها قبل الدفع.
+    </p>
+
+</section>
+
+<section id="contact" class="section">
+
+    <h2>اطلب خدمتك الآن</h2>
+
+    <p class="section-description">
+        املأ البيانات التالية وسنتواصل معك.
+    </p>
+
+    <form action="{{ url_for('submit_request') }}"
+          method="POST"
+          class="request-form">
+
+        <input
+            type="text"
+            name="customer_name"
+            placeholder="اسمك"
+            maxlength="100"
+            required
+        >
+
+        <input
+            type="text"
+            name="contact"
+            placeholder="رقم الهاتف أو وسيلة التواصل"
+            maxlength="100"
+            required
+        >
+
+        <select name="service_type" required>
+            <option value="">اختر الخدمة</option>
+            <option value="cybersecurity">الأمن السيبراني</option>
+            <option value="web-development">تطوير المواقع</option>
+            <option value="protection">الحماية التقنية</option>
+        </select>
+
+        <textarea
+            name="description"
+            placeholder="اشرح لنا الخدمة التي تحتاجها"
+            maxlength="2000"
+            required
+        ></textarea>
+
+        <button type="submit">إرسال الطلب</button>
+
+    </form>
+
+    {% with messages = get_flashed_messages() %}
+        {% for message in messages %}
+            <p class="flash-message">{{ message }}</p>
+        {% endfor %}
+    {% endwith %}
+
+    <div class="contact-info">
+
+        <h2>تواصل مع PHARAOH GHOST</h2>
+
+        <p class="section-description">
+            اختر وسيلة التواصل المناسبة.
+        </p>
+
+        <div class="cards">
+
+            <article class="card contact-card">
+                <h3>واتساب الأساسي</h3>
+                <p>للتواصل المباشر</p>
+                <a href="https://wa.me/201134837202"
+                   target="_blank"
+                   rel="noopener noreferrer">تواصل الآن</a>
+            </article>
+
+            <article class="card contact-card">
+                <h3>واتساب الاحتياطي</h3>
+                <p>وسيلة تواصل بديلة</p>
+                <a href="https://wa.me/201500633830"
+                   target="_blank"
+                   rel="noopener noreferrer">تواصل الآن</a>
+            </article>
+
+            <article class="card contact-card">
+                <h3>حساب تيليجرام</h3>
+                <p>@Pharaoh_Ghost</p>
+                <a href="https://t.me/Pharaoh_Ghost"
+                   target="_blank"
+                   rel="noopener noreferrer">مراسلتنا</a>
+            </article>
+
+            <article class="card contact-card">
+                <h3>قناة تيليجرام</h3>
+                <p>تابع آخر التحديثات</p>
+                <a href="https://t.me/pharaoh_ghost11"
+                   target="_blank"
+                   rel="noopener noreferrer">انضم للقناة</a>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>𓂀 PHARAOH GHOST</p>
+    <p>جميع الحقوق محفوظة © 2026</p>
+</footer>
+
+</body>
+</html>
+
